@@ -230,7 +230,7 @@ as well with the default completion styles.
      (use-package orderless
        :custom
        ;; (orderless-style-dispatchers '(orderless-affix-dispatch))
-       ;; (orderless-component-separator #'orderless-escapable-split-on-space)
+       ;; (orderless-component-separator #'orderless-escapable-split)
        (completion-styles '(orderless basic))
        (completion-category-overrides '((file (styles partial-completion))))
        (completion-category-defaults nil) ;; Disable defaults, use our settings
@@ -746,18 +746,18 @@ Node: Features2138
 Node: Installation3584
 Node: Key bindings4117
 Node: Configuration5452
-Node: Auto completion11497
-Node: Buffer-local/Corfu-only completion styles13626
-Node: Completing in the minibuffer16025
-Node: Completing in the Eshell or Shell17574
-Node: Orderless completion19371
-Node: TAB-only completion22444
-Node: TAB-and-Go completion23813
-Node: Transfer completion to the minibuffer24903
-Node: Extensions26324
-Node: Complementary packages28403
-Node: Alternatives30711
-Node: Debugging Corfu32504
+Node: Auto completion11488
+Node: Buffer-local/Corfu-only completion styles13617
+Node: Completing in the minibuffer16016
+Node: Completing in the Eshell or Shell17565
+Node: Orderless completion19362
+Node: TAB-only completion22435
+Node: TAB-and-Go completion23804
+Node: Transfer completion to the minibuffer24894
+Node: Extensions26315
+Node: Complementary packages28394
+Node: Alternatives30702
+Node: Debugging Corfu32495
 
 End Tag Table
 
